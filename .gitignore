@@ -43,9 +43,7 @@ memory-local/
 Work/
 knowledge/
 Memory/
-!.asha/
-.asha/*
-!.asha/config.json
+/.asha/
 .asha/cache/
 .asha/state/
 # <<< asha workspace private roots <<<
