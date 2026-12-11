@@ -25,6 +25,11 @@ ignore = [
     # proc-macro-error 1.0.4: unmaintained, no patched release.
     # GTK3's gtk3-macros / glib-macros require it; await upstream replacement.
     "RUSTSEC-2024-0370",
+    # chrono 0.4.45: unmaintained (deprecated upstream), no patched release.
+    # Lockfile-only: tauri-utils 2.11.0 -> serde_with 3.25.0 optional
+    # chrono_0_4, reached only via weak features (rust-lang/cargo#10801);
+    # not compiled as of 21ba833. Remove when chrono leaves Cargo.lock.
+    "RUSTSEC-2026-0543",
 ]
 
 [output]
